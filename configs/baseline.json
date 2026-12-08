@@ -1,0 +1,16 @@
+{
+  "notional": 10000000,
+  "tenor": 1.0,
+  "spot": 100,
+  "strike": 90,
+  "knock_in": 75,
+  "knock_out": 100,
+  "coupon": 0.10,
+  "rate": 0.04,
+  "dividend": 0.02,
+  "volatility": 0.25,
+  "steps": 252,
+  "payments": 12,
+  "paths": 131072,
+  "seed": 20261208
+}

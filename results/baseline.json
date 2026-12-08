@@ -1,0 +1,29 @@
+{
+  "paths": 131072,
+  "fcn_pv_usd": {
+    "mean": 9958746.344688214,
+    "ci95_half_width": 3401.602211361714
+  },
+  "par_coupon": 0.11275543191567744,
+  "risk_neutral_early_call_frequency": 0.8238143920898438,
+  "max_abs_replication_error_usd": 1.1175870895385742e-08,
+  "vanilla_put_pv_per_share": {
+    "mean": 4.520467931769192,
+    "ci95_half_width": 0.04438308195356254,
+    "black_scholes": 4.524213717683544
+  },
+  "convergence": {
+    "8192": {
+      "mean": 9968441.277793922,
+      "ci95_half_width": 13263.035402471556
+    },
+    "32768": {
+      "mean": 9960503.511606894,
+      "ci95_half_width": 6780.712081721682
+    },
+    "131072": {
+      "mean": 9958746.344688214,
+      "ci95_half_width": 3401.602211361714
+    }
+  }
+}
