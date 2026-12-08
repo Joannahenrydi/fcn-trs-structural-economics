@@ -1,8 +1,8 @@
-# FCN vs. TRS: Quantitative Analysis of Structured Product Repackaging
+# Market-Calibrated FCN/TRS Historical Backtesting & Structural Economics
 
 Pricing equivalence, funding efficiency, residual risk and capital allocation.
 
-**Research through v0.3.1 — Independent numerical validation**
+**Research through v0.4 — Public market data and historical trade replay**
 
 This independent Q-Quant research project studies when a directly held fixed coupon note and a synthetic position via an FCN-linked total return swap deliver equivalent cash flows, and how frictions can alter the economics.
 
@@ -23,12 +23,26 @@ The experiment reads [synthetic inputs](configs/baseline.json) and writes [repro
 
 The [v0.3.1 validation report](research/independent_validation.md) documents grid refinement, independent cash-flow Monte Carlo, Greeks stability and bootstrap tail intervals.
 
+## Historical replay
+
+```sh
+python -m experiments.market_data --end 2026-12-08
+python -m experiments.historical_replay
+python -m experiments.edgar_replay
+```
+
+The first command fetches SPX, SOFR and VIX. The replay writes the locally generated daily ledger to `results/historical_ledger.csv`. See the [v0.4 methodology and results](research/historical_replay.md), [summary JSON](results/historical_summary.json) and [public contract cash-flow reconstruction](results/edgar_note_replay.json).
+
 ## Roadmap
 
 - v0.2 — GBM reference marks, fair TRS spread and Greeks implemented. Heston and worst-of remain extensions.
 - v0.3 — Selected B2B residual P&L scenarios, attribution and tail risk implemented. See the findings for remaining scenarios.
-- v0.4 — Funding accounts, collateral and liquidity stress.
-- v0.5 — Exposure, CVA, DVA, FVA, MVA and wrong-way risk.
-- v1.0 — Constrained structure selection, break-even surface, dashboard, independent validation and research release.
+- v0.4 — Public market data and historical trade replay.
+- v0.5 — Daily funding, collateral and closeout.
+- v0.6 — Heston, worst-of and historical calibration.
+- v0.7 — Historical B2B P&L attribution and XVA.
+- v0.8 — Capital efficiency, structure optimization and break-even surface.
+- v0.9 — Out-of-sample validation and stress testing.
+- v1.0 — Frozen research release.
 
 The GBM and vanilla option utilities are reused from the existing Structured Products Pricing and Hedging research project.

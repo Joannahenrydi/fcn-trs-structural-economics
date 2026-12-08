@@ -1,0 +1,19 @@
+{
+  "source": "https://www.sec.gov/Archives/edgar/data/83246/000110465923036178/tm2310004d13dps_424b2.pdf",
+  "events": [
+    {
+      "observation": "2023-06-22",
+      "payment": "2023-06-26",
+      "coupon_usd_per_note": 0.195,
+      "redemption_usd_per_note": 0.0,
+      "event": "observation"
+    },
+    {
+      "observation": "2023-09-22",
+      "payment": "2023-09-26",
+      "coupon_usd_per_note": 0.195,
+      "redemption_usd_per_note": 10.0,
+      "event": "autocall"
+    }
+  ]
+}

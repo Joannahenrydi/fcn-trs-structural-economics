@@ -1,0 +1,18 @@
+{
+  "start": "2019-01-01",
+  "end": "2026-12-08",
+  "notional": 10000000,
+  "annual_coupon": 0.10,
+  "strike_ratio": 0.90,
+  "ki_ratio": 0.75,
+  "ko_ratio": 1.00,
+  "imperfect_ko_ratio": 1.02,
+  "payments": 12,
+  "sessions_per_payment": 21,
+  "vol_lookback": 60,
+  "dividend_yield_proxy": 0.02,
+  "direct_funding_spread": 0.005,
+  "imperfect_funding_spread": 0.0075,
+  "valuation_paths": 2048,
+  "valuation_seed": 40401
+}

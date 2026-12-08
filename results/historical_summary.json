@@ -1,0 +1,61 @@
+{
+  "data_sha256": {
+    "SP500": "b3d1886b95cff87d81e616bb08cfd6033100ea0fd506eefea94aa0e141805243",
+    "SOFR": "5d584a0c847af645bc6d27698d071d6b678f08c314488b469d6c6784d55b63c3",
+    "VIXCLS": "a541ef6becc5c5c3552af837974d7f31e00f1c8b16355b5b230e9aa5ac3b556f"
+  },
+  "first_trade": "2019-01-02",
+  "market_through": "2026-12-07",
+  "monthly_cohorts": 96,
+  "ledger_rows": 22992,
+  "open_cohorts": [
+    "SPX-2026-06-01",
+    "SPX-2026-08-03",
+    "SPX-2026-09-01",
+    "SPX-2026-10-01",
+    "SPX-2026-11-02",
+    "SPX-2026-12-01"
+  ],
+  "books": {
+    "A_direct_fcn": {
+      "historical_net_pnl_usd": -710780.3780471322,
+      "mean_cohort_pnl_usd": -7403.962271324311,
+      "gross_funding_cost_usd": 5938894.591939236,
+      "net_funding_cost_usd": 5938894.591939236,
+      "max_single_cohort_funding_gap_proxy_usd": 10685633.588931223,
+      "active_date_daily_es_97_5_usd": 699958.1619112197,
+      "maximum_drawdown_usd": 8140580.440784915,
+      "max_abs_reconciliation_error_usd": 9.251834853785113e-10
+    },
+    "B_matched_fcn": {
+      "historical_net_pnl_usd": 0.0,
+      "mean_cohort_pnl_usd": 0.0,
+      "gross_funding_cost_usd": 0.0,
+      "net_funding_cost_usd": 0.0,
+      "max_single_cohort_funding_gap_proxy_usd": 0.0,
+      "active_date_daily_es_97_5_usd": 0.0,
+      "maximum_drawdown_usd": 0.0,
+      "max_abs_reconciliation_error_usd": 0.0
+    },
+    "C_matched_trs": {
+      "historical_net_pnl_usd": -9.677592061052565e-11,
+      "mean_cohort_pnl_usd": -1.0080825063596421e-12,
+      "gross_funding_cost_usd": 5048033.765181188,
+      "net_funding_cost_usd": 0.0,
+      "max_single_cohort_funding_gap_proxy_usd": 0.0,
+      "active_date_daily_es_97_5_usd": 3.2241587177850305e-12,
+      "maximum_drawdown_usd": 1.0530243343964685e-10,
+      "max_abs_reconciliation_error_usd": 2.9103830456733704e-11
+    },
+    "D_imperfect_trs": {
+      "historical_net_pnl_usd": -4119322.8970493246,
+      "mean_cohort_pnl_usd": -42909.61351093045,
+      "gross_funding_cost_usd": 8372296.867658236,
+      "net_funding_cost_usd": 3324263.1024770485,
+      "max_single_cohort_funding_gap_proxy_usd": 10520827.25036298,
+      "active_date_daily_es_97_5_usd": 129024.64619072096,
+      "maximum_drawdown_usd": 4693501.688877492,
+      "max_abs_reconciliation_error_usd": 2.342858351767063e-09
+    }
+  }
+}
