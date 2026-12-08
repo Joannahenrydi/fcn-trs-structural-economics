@@ -1,0 +1,10 @@
+{
+  "physical_drift": 0.06,
+  "notional_gap": 0.02,
+  "funding_spread": 0.0075,
+  "hedge_ko": 102,
+  "payment_delay_days": 5,
+  "annual_hazard": 0.02,
+  "credit_collateral_fraction": 0.95,
+  "recovery": 0.40
+}

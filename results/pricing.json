@@ -1,0 +1,29 @@
+{
+  "chain_pv_usd": 9950806.812879339,
+  "chain_fine_pv_usd": 9955818.388889087,
+  "gbm_mc_pv_usd": {
+    "mean": 9955541.708372563,
+    "ci95_half_width": 3451.922841566246
+  },
+  "fair_fixed_notional_spread_bps": -22.756744338817107,
+  "coarse_grid_spread_bps": -7.537237043177244,
+  "calibration_spread_ci95_half_width_bps": 15.283619922929388,
+  "holdout_trs_pv_usd": {
+    "mean": 1256.3500364407273,
+    "ci95_half_width": 4930.9770197189655
+  },
+  "greeks": {
+    "delta_per_spot": 16415.05566868279,
+    "gamma_per_spot_squared": -1970.753579692915,
+    "vega_per_vol_point": -18540.766790467314,
+    "rho_per_rate_point": -19108.388641044497,
+    "theta_per_trading_day_fixed_relative_calendar": 8.625543316826224
+  },
+  "greeks_finer_grid": {
+    "delta_per_spot": 15933.274433143437,
+    "gamma_per_spot_squared": -1972.0797406584024,
+    "vega_per_vol_point": -18834.907754674554,
+    "rho_per_rate_point": -19260.563815947622,
+    "theta_per_trading_day_fixed_relative_calendar": 25.14214683137834
+  }
+}

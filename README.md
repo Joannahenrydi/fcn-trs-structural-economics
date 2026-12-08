@@ -2,7 +2,7 @@
 
 Pricing equivalence, funding efficiency, residual risk and capital allocation.
 
-**v0.1 study — Contract & Payoff Engine**
+**Research through v0.3 — Contract valuation and B2B residual risk**
 
 This independent Q-Quant research project studies when a directly held fixed coupon note and a synthetic position via an FCN-linked total return swap deliver equivalent cash flows, and how frictions can alter the economics.
 
@@ -13,16 +13,17 @@ Use Python 3.11 or newer from the repository root.
 ```sh
 python -m pip install -r requirements.txt
 python -m experiments.baseline
+python -m experiments.economics
 python -m pip install pytest
 python -m pytest -q
 ```
 
-The experiment reads [synthetic inputs](configs/baseline.json) and writes [reproducible results](results/baseline.json). See the [methodology and validation](research/validation_report.md).
+The experiment reads [synthetic inputs](configs/baseline.json) and writes [reproducible results](results/baseline.json). See the [v0.1 validation](research/validation_report.md) and the [v0.2–v0.3 findings](research/pricing_and_residual_risk.md).
 
 ## Roadmap
 
-- v0.2 — Fair reference marks, fair TRS spread, Greeks, Heston and worst-of.
-- v0.3 — Back-to-back residual P&L scenarios, attribution and tail risk.
+- v0.2 — GBM reference marks, fair TRS spread and Greeks implemented. Heston and worst-of remain extensions.
+- v0.3 — Selected B2B residual P&L scenarios, attribution and tail risk implemented. See the findings for remaining scenarios.
 - v0.4 — Funding accounts, collateral and liquidity stress.
 - v0.5 — Exposure, CVA, DVA, FVA, MVA and wrong-way risk.
 - v1.0 — Constrained structure selection, break-even surface, dashboard, independent validation and research release.
