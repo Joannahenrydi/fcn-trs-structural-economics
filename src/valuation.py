@@ -3,12 +3,15 @@ import numpy as np
 from math import erf
 
 
-def continuation_grid(note, steps, rate, dividend, volatility, size=401):
+def continuation_grid(note, steps, rate, dividend, volatility, size=401, *, align_barriers=False):
     """Return spot grid and monthly ex-payment marks by knock-in state."""
     dt = note.tenor / steps
     stride = steps // note.payments
     anchor = np.log(note.knock_in)
     spacing = 4 / (size - 1)
+    if align_barriers:
+        barrier_gap = np.log(note.knock_out / note.knock_in)
+        spacing = barrier_gap / max(1, round(barrier_gap / spacing))
     log_grid = anchor + spacing * (np.arange(size) - size // 2 - 0.5)
     grid = np.exp(log_grid)
     edges = (log_grid[1:] + log_grid[:-1]) / 2
@@ -28,7 +31,7 @@ def continuation_grid(note, steps, rate, dividend, volatility, size=401):
         if day % stride == 0:
             marks[day // stride] = values
             if day:
-                values[:, grid >= note.knock_out] = note.notional
+                values[:, log_grid >= np.log(note.knock_out)] = note.notional
                 values += coupon
     return grid, marks
 

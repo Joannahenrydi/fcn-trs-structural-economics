@@ -21,14 +21,14 @@ def metrics(pnl):
     }
 
 
-def main():
+def main(*, write_results=True, seed_offset=1):
     c = json.loads((ROOT / "configs/baseline.json").read_text())
     stress = json.loads((ROOT / "configs/residual.json").read_text())
     note = Note(**{key: c[key] for key in Note.__dataclass_fields__})
     rate, dividend, vol = (c[key] for key in ("rate", "dividend", "volatility"))
     steps, spot, paths = c["steps"], c["spot"], c["paths"]
     dt = note.tenor / steps
-    rng = np.random.default_rng(c["seed"] + 1)
+    rng = np.random.default_rng(c["seed"] + seed_offset)
 
     def grid_for(n=note, r=rate, v=vol, size=401):
         return continuation_grid(n, steps, r, dividend, v, size)
@@ -119,8 +119,10 @@ def main():
             "standalone": {name: metrics(pnl[:, i]) for i, name in enumerate(names)},
             "combined_es_attribution": dict(zip(names, (-pnl[worst].mean(axis=0)).tolist()))}
     assert abs(sum(risk["combined_es_attribution"].values()) - risk["S9_combined"]["es_97_5"]) < 1e-6
-    for name, payload in (("pricing", pricing), ("residual", risk)):
-        (ROOT / f"results/{name}.json").write_text(json.dumps(payload, indent=2) + "\n")
+    if write_results:
+        for name, payload in (("pricing", pricing), ("residual", risk)):
+            (ROOT / f"results/{name}.json").write_text(json.dumps(payload, indent=2) + "\n")
+    return names, pnl
 
 
 if __name__ == "__main__":
