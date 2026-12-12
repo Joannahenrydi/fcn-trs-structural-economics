@@ -1,0 +1,62 @@
+{
+  "scope": "synthetic policy and portfolio-level capital proxy",
+  "assumptions": {
+    "opening_liquid_capital_usd_assumed": 22000000,
+    "required_liquid_capital_floor_usd_assumed": 5000000,
+    "gross_mtm_capital_proxy_rate": 0.05,
+    "management_buffer_usd": 5000000,
+    "external_funding_limit_usd": 65000000,
+    "daily_es_limit_usd": 150000,
+    "capital_shadow_weight": 0.01,
+    "liquidity_shadow_weight": 0.005
+  },
+  "scenarios": {
+    "A_no_reuse": {
+      "pnl_usd": -4593708.096566319,
+      "es_usd": 129158.32786630013,
+      "peak_external_usd": 81109944.90168422,
+      "peak_reused_usd": 0.0,
+      "peak_capital_charge_proxy_usd": 7933974.426411809,
+      "min_capital_headroom_proxy_usd": 983767.575774977,
+      "checks": {
+        "capital_proxy": true,
+        "liquidity": false,
+        "tail_risk": true
+      },
+      "feasible": false,
+      "score_usd": -5078597.565338859
+    },
+    "B_local_half": {
+      "pnl_usd": -4384664.220585587,
+      "es_usd": 129058.7852766464,
+      "peak_external_usd": 47118559.17387423,
+      "peak_reused_usd": 40352594.93565738,
+      "peak_capital_charge_proxy_usd": 7933974.426411809,
+      "min_capital_headroom_proxy_usd": 1214458.2134065088,
+      "checks": {
+        "capital_proxy": true,
+        "liquidity": true,
+        "tail_risk": true
+      },
+      "feasible": true,
+      "score_usd": -4699596.760719077
+    },
+    "C_eligible_pool": {
+      "pnl_usd": -4201594.083134397,
+      "es_usd": 129038.31368602572,
+      "peak_external_usd": 22485165.555467047,
+      "peak_reused_usd": 77142785.79542387,
+      "peak_capital_charge_proxy_usd": 7933974.426411809,
+      "min_capital_headroom_proxy_usd": 1416510.117332751,
+      "checks": {
+        "capital_proxy": true,
+        "liquidity": true,
+        "tail_risk": true
+      },
+      "feasible": true,
+      "score_usd": -4393359.655175851
+    }
+  },
+  "best_feasible_if_trade_required": "C_eligible_pool",
+  "selected_if_no_trade_available": "no_trade"
+}

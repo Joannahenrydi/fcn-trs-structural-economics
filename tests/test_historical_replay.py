@@ -59,3 +59,14 @@ def test_treasury_pool_reuses_surplus_across_trades_without_overfunding():
     assert external_balance(positions, .5, False) == (100., 20.)
     assert external_balance(positions, 1., True) == (0., 120.)
     assert prior_lookup({"2020-01-01": 1., "2020-01-03": 2.})("2020-01-03") == 1.
+
+
+def test_restricted_funding_keeps_im_and_legal_entities_separate():
+    from experiments.regulatory_feasibility import allocate
+
+    positions = [("a", "E1", "P1", 30., 10., 100.),
+                 ("b", "E1", "P1", 15., 5., 0.),
+                 ("c", "E2", "P1", 40., 10., 0.),
+                 ("d", "E1", "P2", 20., 5., 0.)]
+    assert allocate(positions, .5, False) == (105., 30.)
+    assert allocate(positions, 1., True) == (90., 45.)

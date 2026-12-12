@@ -1,0 +1,10 @@
+{
+  "opening_liquid_capital_usd_assumed": 22000000,
+  "required_liquid_capital_floor_usd_assumed": 5000000,
+  "gross_mtm_capital_proxy_rate": 0.05,
+  "management_buffer_usd": 5000000,
+  "external_funding_limit_usd": 65000000,
+  "daily_es_limit_usd": 150000,
+  "capital_shadow_weight": 0.01,
+  "liquidity_shadow_weight": 0.005
+}

@@ -2,7 +2,7 @@
 
 Pricing equivalence, funding efficiency, residual risk and capital allocation.
 
-**Research through v0.5.2 — Cash reuse and Treasury funding**
+**Research through v0.5.3 — Regulatory-constrained funding feasibility**
 
 This independent Q-Quant research project studies when a directly held fixed coupon note and a synthetic position via an FCN-linked total return swap deliver equivalent cash flows, and how frictions can alter the economics.
 
@@ -40,6 +40,8 @@ The [v0.5 ledger](research/daily_pnl.md) adds deferred funding, collateral balan
 See the [v0.5.1 validation](research/pnl_explain_validation.md) for independent funding and cash reconstruction, CSA sensitivities and adverse-day attribution.
 
 The [v0.5.2 Treasury replay](research/treasury_replay.md) compares cash reuse policies and applies public HIBOR and USD/HKD to the pooled funding scenario.
+
+The [v0.5.3 constraint study](research/regulatory_feasibility.md) fixes market inputs across cash reuse policies and checks synthetic funding, capital and ES limits.
 
 ## Roadmap
 
