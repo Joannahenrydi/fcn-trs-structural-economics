@@ -83,3 +83,20 @@ def test_joint_stress_uses_same_snapshot_for_capital_and_liquidity():
     assert result == {"stress_pnl_loss_usd": 20., "external_usd": 50.,
                       "capital_headroom_usd": -10., "line_headroom_usd": -20.}
     assert summarize([{"date": "2020-01-01", **result}])["joint_breach_days"] == 1
+
+
+def test_forced_closeout_is_absorbing():
+    from experiments.multiday_stress import Position, simulate
+
+    anchor = date(2020, 1, 6)
+    historical = json.loads((ROOT / "configs/historical.json").read_text())
+    csa = json.loads((ROOT / "configs/daily_pnl.json").read_text())
+    cfg = json.loads((ROOT / "configs/multiday_stress.json").read_text())
+    note = Position("T", "P", 0., 90., 75., 100., False, np.array([3]),
+                    np.zeros((4, 3)), False, 10_000_000., True)
+    rows = simulate("E", [note], (anchor, 100., .04, .2, 20.),
+                    [anchor+timedelta(days=i) for i in (1, 2)],
+                    {"line_usd": 0.}, cfg, historical, csa)
+    assert [row["state"] for row in rows] == ["forced_closeout", "closed"]
+    assert rows[0]["closeout_cost_usd"] > 0
+    assert rows[1]["cumulative_pnl_usd"] == rows[0]["cumulative_pnl_usd"]

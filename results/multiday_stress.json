@@ -1,0 +1,340 @@
+{
+  "2020-03-16": {
+    "entity_0": [
+      {
+        "date": "2020-03-17",
+        "state": "open",
+        "settled_margin_call_usd": 0.0,
+        "posted_collateral_usd": 16961087.07020005,
+        "next_margin_due_usd": 129134.10482569318,
+        "reused_usd": 13277893.801400905,
+        "external_usd": 3488436.6038831444,
+        "line_usd": 11375000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": -10376.53342523519,
+        "funding_cost_usd": 0.0,
+        "cumulative_pnl_usd": -10376.53342523519
+      },
+      {
+        "date": "2020-03-18",
+        "state": "open",
+        "settled_margin_call_usd": 129134.10482569318,
+        "posted_collateral_usd": 17090221.17502574,
+        "next_margin_due_usd": 198846.13017137907,
+        "reused_usd": 11235140.90887769,
+        "external_usd": 5513318.832140078,
+        "line_usd": 9750000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": -33591.18575209193,
+        "funding_cost_usd": 300.3931520010485,
+        "cumulative_pnl_usd": -44268.11232932817
+      },
+      {
+        "date": "2020-03-19",
+        "state": "open",
+        "settled_margin_call_usd": 198846.13017137907,
+        "posted_collateral_usd": 17289067.30519712,
+        "next_margin_due_usd": 313708.3060930036,
+        "reused_usd": 9192388.016354473,
+        "external_usd": 7554713.457588458,
+        "line_usd": 8125000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": -24423.242301248945,
+        "funding_cost_usd": 474.7580105453956,
+        "cumulative_pnl_usd": -69166.11264112251
+      },
+      {
+        "date": "2020-03-20",
+        "state": "open",
+        "settled_margin_call_usd": 313708.3060930036,
+        "posted_collateral_usd": 17602775.611290123,
+        "next_margin_due_usd": -5189.039831830189,
+        "reused_usd": 9192388.016354473,
+        "external_usd": 7946543.055546238,
+        "line_usd": 8125000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": 26310.049541775137,
+        "funding_cost_usd": 650.5447699590061,
+        "cumulative_pnl_usd": -43506.607869306376
+      },
+      {
+        "date": "2020-03-23",
+        "state": "forced_closeout",
+        "settled_margin_call_usd": -5189.039831830189,
+        "posted_collateral_usd": 17597586.571458295,
+        "next_margin_due_usd": -350570.73718284257,
+        "reused_usd": 9192388.016354473,
+        "external_usd": 8156987.516024605,
+        "line_usd": 8125000.0,
+        "pre_closeout_shortfall_usd": 31987.51602460537,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 118053.50272020295,
+        "market_pnl_usd": 21457.395261297934,
+        "funding_cost_usd": 2052.856956016112,
+        "cumulative_pnl_usd": -142155.5722842275
+      }
+    ],
+    "entity_1": [
+      {
+        "date": "2020-03-17",
+        "state": "open",
+        "settled_margin_call_usd": 0.0,
+        "posted_collateral_usd": 8313237.938655118,
+        "next_margin_due_usd": 4980.822300508618,
+        "reused_usd": 6682689.718916527,
+        "external_usd": 1550201.4269428402,
+        "line_usd": 11375000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": -19269.653214416467,
+        "funding_cost_usd": 0.0,
+        "cumulative_pnl_usd": -19269.653214416467
+      },
+      {
+        "date": "2020-03-18",
+        "state": "open",
+        "settled_margin_call_usd": 4980.822300508618,
+        "posted_collateral_usd": 8318218.760955627,
+        "next_margin_due_usd": 171070.2602206571,
+        "reused_usd": 5654583.608313984,
+        "external_usd": 2495440.1364988266,
+        "line_usd": 9750000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": 19930.46128534712,
+        "funding_cost_usd": 133.48956732007792,
+        "cumulative_pnl_usd": 527.3185036105751
+      },
+      {
+        "date": "2020-03-19",
+        "state": "open",
+        "settled_margin_call_usd": 171070.2602206571,
+        "posted_collateral_usd": 8489289.021176284,
+        "next_margin_due_usd": 4462.725747715682,
+        "reused_usd": 4626477.4977114415,
+        "external_usd": 3637898.3330804342,
+        "line_usd": 8125000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": -32321.455589856952,
+        "funding_cost_usd": 214.88512286517673,
+        "cumulative_pnl_usd": -32009.022209111554
+      },
+      {
+        "date": "2020-03-20",
+        "state": "open",
+        "settled_margin_call_usd": 4462.725747715682,
+        "posted_collateral_usd": 8493751.746924,
+        "next_margin_due_usd": -1196.4731605295092,
+        "reused_usd": 4626477.4977114415,
+        "external_usd": 3649588.1857554037,
+        "line_usd": 8125000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": 17015.599750909023,
+        "funding_cost_usd": 313.2634675708151,
+        "cumulative_pnl_usd": -15306.685925773345
+      },
+      {
+        "date": "2020-03-23",
+        "state": "open",
+        "settled_margin_call_usd": -1196.4731605295092,
+        "posted_collateral_usd": 8492555.27376347,
+        "next_margin_due_usd": -5190.146582731977,
+        "reused_usd": 4626477.4977114415,
+        "external_usd": 3752540.2215896877,
+        "line_usd": 8125000.0,
+        "pre_closeout_shortfall_usd": 0.0,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 0.0,
+        "market_pnl_usd": 597.2329411339015,
+        "funding_cost_usd": 942.8102813201458,
+        "cumulative_pnl_usd": -15652.26326595959
+      }
+    ]
+  },
+  "2022-11-30": {
+    "entity_0": [
+      {
+        "date": "2022-12-01",
+        "state": "forced_closeout",
+        "settled_margin_call_usd": 0.0,
+        "posted_collateral_usd": 40578754.96945068,
+        "next_margin_due_usd": -20466157.576525267,
+        "reused_usd": 13228433.16993463,
+        "external_usd": 27168096.473394122,
+        "line_usd": 11375000.0,
+        "pre_closeout_shortfall_usd": 15793096.473394122,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 137261.08974063507,
+        "market_pnl_usd": 16919.582235680893,
+        "funding_cost_usd": 0.0,
+        "cumulative_pnl_usd": -120341.50750495418
+      },
+      {
+        "date": "2022-12-02",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -120341.50750495418
+      },
+      {
+        "date": "2022-12-05",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -120341.50750495418
+      },
+      {
+        "date": "2022-12-06",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -120341.50750495418
+      },
+      {
+        "date": "2022-12-07",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -120341.50750495418
+      }
+    ],
+    "entity_1": [
+      {
+        "date": "2022-12-01",
+        "state": "forced_closeout",
+        "settled_margin_call_usd": 0.0,
+        "posted_collateral_usd": 40731586.26201652,
+        "next_margin_due_usd": -8303.126707119867,
+        "reused_usd": 26186380.459431015,
+        "external_usd": 14727395.03695906,
+        "line_usd": 11375000.0,
+        "pre_closeout_shortfall_usd": 3352395.0369590595,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 277014.1232513432,
+        "market_pnl_usd": -16126.700231188908,
+        "funding_cost_usd": 0.0,
+        "cumulative_pnl_usd": -293140.8234825321
+      },
+      {
+        "date": "2022-12-02",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -293140.8234825321
+      },
+      {
+        "date": "2022-12-05",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -293140.8234825321
+      },
+      {
+        "date": "2022-12-06",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -293140.8234825321
+      },
+      {
+        "date": "2022-12-07",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -293140.8234825321
+      }
+    ]
+  },
+  "2023-02-01": {
+    "entity_0": [
+      {
+        "date": "2023-02-02",
+        "state": "forced_closeout",
+        "settled_margin_call_usd": 0.0,
+        "posted_collateral_usd": 20677455.685113963,
+        "next_margin_due_usd": -10336834.765527189,
+        "reused_usd": 6548140.511090114,
+        "external_usd": 14155168.604333034,
+        "line_usd": 11375000.0,
+        "pre_closeout_shortfall_usd": 2780168.604333034,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 70477.12064738404,
+        "market_pnl_usd": -2945.244407095015,
+        "funding_cost_usd": 0.0,
+        "cumulative_pnl_usd": -73422.36505447906
+      },
+      {
+        "date": "2023-02-03",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -73422.36505447906
+      },
+      {
+        "date": "2023-02-06",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -73422.36505447906
+      },
+      {
+        "date": "2023-02-07",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -73422.36505447906
+      },
+      {
+        "date": "2023-02-08",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -73422.36505447906
+      }
+    ],
+    "entity_1": [
+      {
+        "date": "2023-02-02",
+        "state": "forced_closeout",
+        "settled_margin_call_usd": 0.0,
+        "posted_collateral_usd": 51680056.55515362,
+        "next_margin_due_usd": -20698717.78709595,
+        "reused_usd": 13023059.796472073,
+        "external_usd": 38930415.27860318,
+        "line_usd": 11375000.0,
+        "pre_closeout_shortfall_usd": 27555415.27860318,
+        "unfunded_closeout_usd": 0.0,
+        "closeout_cost_usd": 245616.02515562592,
+        "market_pnl_usd": -106833.14383848757,
+        "funding_cost_usd": 0.0,
+        "cumulative_pnl_usd": -352449.16899411345
+      },
+      {
+        "date": "2023-02-03",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -352449.16899411345
+      },
+      {
+        "date": "2023-02-06",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -352449.16899411345
+      },
+      {
+        "date": "2023-02-07",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -352449.16899411345
+      },
+      {
+        "date": "2023-02-08",
+        "state": "closed",
+        "unfunded_closeout_usd": 0.0,
+        "cumulative_pnl_usd": -352449.16899411345
+      }
+    ]
+  }
+}

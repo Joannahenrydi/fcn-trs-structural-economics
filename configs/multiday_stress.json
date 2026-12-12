@@ -1,0 +1,10 @@
+{
+  "anchor_dates": ["2020-03-16", "2022-11-30", "2023-02-01"],
+  "spot_multipliers": [1.04, 1.08, 1.12, 1.10, 1.06],
+  "vol_additions": [0.05, 0.10, 0.15, 0.12, 0.08],
+  "line_fractions": [0.35, 0.30, 0.25, 0.25, 0.25],
+  "eligible_cash_fractions": [0.65, 0.55, 0.45, 0.45, 0.45],
+  "margin_lag_sessions": 1,
+  "closeout_bps": 35,
+  "financing_spread": 0.02
+}
