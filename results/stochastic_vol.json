@@ -1,0 +1,122 @@
+{
+  "paths": 65536,
+  "results": {
+    "gbm": {
+      "pv_usd": {
+        "mean": 9955717.390515573,
+        "ci95_half_width": 4887.662929494174
+      },
+      "early_call_frequency": 0.8213043212890625,
+      "principal_loss_frequency": 0.1207733154296875
+    },
+    "heston_daily": {
+      "pv_usd": {
+        "mean": 9931685.004844382,
+        "ci95_half_width": 5882.512544797932
+      },
+      "early_call_frequency": 0.84088134765625,
+      "principal_loss_frequency": 0.1086578369140625
+    },
+    "heston_half_day": {
+      "pv_usd": {
+        "mean": 9932086.307296444,
+        "ci95_half_width": 5871.7171731906765
+      },
+      "early_call_frequency": 0.84112548828125,
+      "principal_loss_frequency": 0.108306884765625
+    },
+    "worst_of_gbm_0.2": {
+      "pv_usd": {
+        "mean": 9770189.66874325,
+        "ci95_half_width": 7039.631385014495
+      },
+      "early_call_frequency": 0.6236724853515625,
+      "principal_loss_frequency": 0.2661895751953125
+    },
+    "worst_of_gbm_0.5": {
+      "pv_usd": {
+        "mean": 9808015.86323058,
+        "ci95_half_width": 6695.847895110982
+      },
+      "early_call_frequency": 0.67681884765625,
+      "principal_loss_frequency": 0.23114013671875
+    },
+    "worst_of_gbm_0.8": {
+      "pv_usd": {
+        "mean": 9865042.921450421,
+        "ci95_half_width": 6100.889456584529
+      },
+      "early_call_frequency": 0.7378387451171875,
+      "principal_loss_frequency": 0.186614990234375
+    },
+    "worst_of_gbm_1": {
+      "pv_usd": {
+        "mean": 9955717.390515573,
+        "ci95_half_width": 4887.662929494174
+      },
+      "early_call_frequency": 0.8213043212890625,
+      "principal_loss_frequency": 0.1207733154296875
+    },
+    "worst_of_heston_0.5": {
+      "pv_usd": {
+        "mean": 9759293.113301136,
+        "ci95_half_width": 8252.71588439271
+      },
+      "early_call_frequency": 0.7135009765625,
+      "principal_loss_frequency": 0.2077484130859375
+    },
+    "heston_minus_gbm": {
+      "mean": -23631.08321913128,
+      "ci95_half_width": 2798.5297641340594
+    },
+    "half_day_minus_daily": {
+      "mean": 401.30245206226397,
+      "ci95_half_width": 864.3912335029739
+    },
+    "heston_discounted_stock_ex_dividend": {
+      "mean": 97.99579200782654,
+      "ci95_half_width": 0.17705613515631613,
+      "benchmark": 98.01986733067552
+    },
+    "heston_delta": {
+      "mean": 14768.320963007298,
+      "ci95_half_width": 1315.2729585349362
+    },
+    "heston_gamma": {
+      "mean": -1361.0903679314417,
+      "ci95_half_width": 2566.4346425723334
+    },
+    "heston_initial_vol_vega_per_point": {
+      "mean": -9046.720048798816,
+      "ci95_half_width": 425.0812753941785
+    },
+    "gbm_european_put": {
+      "mean": 4.5387509129075845,
+      "ci95_half_width": 0.06325319733426944,
+      "black_scholes": 4.524213717683544
+    },
+    "public_vix_level_diagnostics": {
+      "2020-03-16": {
+        "vix_decimal": 0.8269,
+        "gbm_pv_usd": {
+          "mean": 8959848.675044013,
+          "ci95_half_width": 17830.097839212245
+        }
+      },
+      "2022-11-30": {
+        "vix_decimal": 0.20579999999999998,
+        "gbm_pv_usd": {
+          "mean": 10039098.201600071,
+          "ci95_half_width": 3710.460935514761
+        }
+      },
+      "2023-02-01": {
+        "vix_decimal": 0.1787,
+        "gbm_pv_usd": {
+          "mean": 10089345.252322312,
+          "ci95_half_width": 3003.3690453063195
+        }
+      }
+    }
+  }
+}

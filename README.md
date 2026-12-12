@@ -2,7 +2,7 @@
 
 Pricing equivalence, funding efficiency, residual risk and capital allocation.
 
-**Research through v0.5.6 — Closeout cash reconciliation and partial liquidation**
+**Research through v0.6 — Heston and worst-of pricing experiments**
 
 This independent Q-Quant research project studies when a directly held fixed coupon note and a synthetic position via an FCN-linked total return swap deliver equivalent cash flows, and how frictions can alter the economics.
 
@@ -48,6 +48,8 @@ The [v0.5.4 stress study](research/entity_stress.md) checks ring-fenced capital 
 The [v0.5.5 liquidity stress replay](research/multiday_stress.md) reprices live legs, settles delayed margin calls and carries forced exits through a five-session horizon.
 
 The [v0.5.6 closeout experiment](research/closeout_reconciliation.md) reconciles cash at the March 2020 trigger and compares full and partial exits.
+
+The [v0.6 pricing study](research/stochastic_vol.md) compares GBM and Heston, tests worst-of correlation sensitivity and reports Monte Carlo Greeks. Historical option-surface calibration remains open.
 
 ## Roadmap
 
