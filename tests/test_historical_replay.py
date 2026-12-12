@@ -70,3 +70,16 @@ def test_restricted_funding_keeps_im_and_legal_entities_separate():
                  ("d", "E1", "P2", 20., 5., 0.)]
     assert allocate(positions, .5, False) == (105., 30.)
     assert allocate(positions, 1., True) == (90., 45.)
+
+
+def test_joint_stress_uses_same_snapshot_for_capital_and_liquidity():
+    from experiments.entity_stress import stress_snapshot, summarize
+
+    positions = [("T", "E", "P", 50., 10., 50.)]
+    terms = {"floor_usd": 20., "buffer_usd": 10., "line_usd": 60.}
+    shock = {"loss": .10, "vm": .10, "im_multiplier": 1.5,
+             "cash_haircut": .50, "line_cut": .50}
+    result = stress_snapshot(positions, 200., [100.], 50., terms, shock, .05)
+    assert result == {"stress_pnl_loss_usd": 20., "external_usd": 50.,
+                      "capital_headroom_usd": -10., "line_headroom_usd": -20.}
+    assert summarize([{"date": "2020-01-01", **result}])["joint_breach_days"] == 1

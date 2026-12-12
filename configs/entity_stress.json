@@ -1,0 +1,12 @@
+{
+  "entities": {
+    "entity_0": {"opening_capital_usd": 11000000, "floor_usd": 2500000, "buffer_usd": 2500000, "line_usd": 32500000},
+    "entity_1": {"opening_capital_usd": 11000000, "floor_usd": 2500000, "buffer_usd": 2500000, "line_usd": 32500000}
+  },
+  "gross_mark_charge": 0.05,
+  "scenarios": {
+    "baseline": {"loss": 0, "vm": 0, "im_multiplier": 1, "cash_haircut": 0, "line_cut": 0},
+    "moderate": {"loss": 0.01, "vm": 0.05, "im_multiplier": 1.25, "cash_haircut": 0.25, "line_cut": 0.25},
+    "severe": {"loss": 0.025, "vm": 0.10, "im_multiplier": 1.5, "cash_haircut": 0.50, "line_cut": 0.50}
+  }
+}

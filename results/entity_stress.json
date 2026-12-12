@@ -1,0 +1,188 @@
+{
+  "assumptions": {
+    "entities": {
+      "entity_0": {
+        "opening_capital_usd": 11000000,
+        "floor_usd": 2500000,
+        "buffer_usd": 2500000,
+        "line_usd": 32500000
+      },
+      "entity_1": {
+        "opening_capital_usd": 11000000,
+        "floor_usd": 2500000,
+        "buffer_usd": 2500000,
+        "line_usd": 32500000
+      }
+    },
+    "gross_mark_charge": 0.05,
+    "scenarios": {
+      "baseline": {
+        "loss": 0,
+        "vm": 0,
+        "im_multiplier": 1,
+        "cash_haircut": 0,
+        "line_cut": 0
+      },
+      "moderate": {
+        "loss": 0.01,
+        "vm": 0.05,
+        "im_multiplier": 1.25,
+        "cash_haircut": 0.25,
+        "line_cut": 0.25
+      },
+      "severe": {
+        "loss": 0.025,
+        "vm": 0.1,
+        "im_multiplier": 1.5,
+        "cash_haircut": 0.5,
+        "line_cut": 0.5
+      }
+    }
+  },
+  "results": {
+    "baseline": {
+      "entity_0": {
+        "dates": 1994,
+        "capital_breach_days": 0,
+        "line_breach_days": 0,
+        "joint_breach_days": 0,
+        "first_joint_breach": null,
+        "worst_capital": {
+          "date": "2022-11-30",
+          "stress_pnl_loss_usd": 0.0,
+          "external_usd": 1979940.7128309906,
+          "capital_headroom_usd": 1004300.535729913,
+          "line_headroom_usd": 30520059.28716901
+        },
+        "worst_line": {
+          "date": "2021-09-21",
+          "stress_pnl_loss_usd": 0.0,
+          "external_usd": 10959786.705481471,
+          "capital_headroom_usd": 4394138.110327665,
+          "line_headroom_usd": 21540213.29451853
+        },
+        "peak_external_usd": 10959786.705481471
+      },
+      "entity_1": {
+        "dates": 1994,
+        "capital_breach_days": 63,
+        "line_breach_days": 0,
+        "joint_breach_days": 0,
+        "first_joint_breach": null,
+        "worst_capital": {
+          "date": "2023-02-01",
+          "stress_pnl_loss_usd": 0.0,
+          "external_usd": 11872458.71027781,
+          "capital_headroom_usd": -1068518.2294380628,
+          "line_headroom_usd": 20627541.28972219
+        },
+        "worst_line": {
+          "date": "2023-02-01",
+          "stress_pnl_loss_usd": 0.0,
+          "external_usd": 11872458.71027781,
+          "capital_headroom_usd": -1068518.2294380628,
+          "line_headroom_usd": 20627541.28972219
+        },
+        "peak_external_usd": 11872458.71027781
+      },
+      "pooled_pass_masks_entity_breach_capital_headroom_usd": 63,
+      "pooled_pass_masks_entity_breach_line_headroom_usd": 0
+    },
+    "moderate": {
+      "entity_0": {
+        "dates": 1994,
+        "capital_breach_days": 0,
+        "line_breach_days": 0,
+        "joint_breach_days": 0,
+        "first_joint_breach": null,
+        "worst_capital": {
+          "date": "2022-11-30",
+          "stress_pnl_loss_usd": 791843.4440219364,
+          "external_usd": 12833348.608328886,
+          "capital_headroom_usd": 212457.09170797653,
+          "line_headroom_usd": 11541651.391671114
+        },
+        "worst_line": {
+          "date": "2023-01-03",
+          "stress_pnl_loss_usd": 576958.5501896741,
+          "external_usd": 16136650.008846425,
+          "capital_headroom_usd": 1509450.3847350907,
+          "line_headroom_usd": 8238349.9911535755
+        },
+        "peak_external_usd": 16136650.008846425
+      },
+      "entity_1": {
+        "dates": 1994,
+        "capital_breach_days": 142,
+        "line_breach_days": 1,
+        "joint_breach_days": 1,
+        "first_joint_breach": "2023-02-01",
+        "worst_capital": {
+          "date": "2023-02-01",
+          "stress_pnl_loss_usd": 1109786.5588007278,
+          "external_usd": 24570218.751859587,
+          "capital_headroom_usd": -2178304.788238791,
+          "line_headroom_usd": -195218.7518595867
+        },
+        "worst_line": {
+          "date": "2023-02-01",
+          "stress_pnl_loss_usd": 1109786.5588007278,
+          "external_usd": 24570218.751859587,
+          "capital_headroom_usd": -2178304.788238791,
+          "line_headroom_usd": -195218.7518595867
+        },
+        "peak_external_usd": 24570218.751859587
+      },
+      "pooled_pass_masks_entity_breach_capital_headroom_usd": 126,
+      "pooled_pass_masks_entity_breach_line_headroom_usd": 1
+    },
+    "severe": {
+      "entity_0": {
+        "dates": 1994,
+        "capital_breach_days": 21,
+        "line_breach_days": 169,
+        "joint_breach_days": 21,
+        "first_joint_breach": "2022-11-01",
+        "worst_capital": {
+          "date": "2022-11-30",
+          "stress_pnl_loss_usd": 1979608.610054841,
+          "external_usd": 25393324.90586624,
+          "capital_headroom_usd": -975308.0743249278,
+          "line_headroom_usd": -9143324.90586624
+        },
+        "worst_line": {
+          "date": "2022-11-30",
+          "stress_pnl_loss_usd": 1979608.610054841,
+          "external_usd": 25393324.90586624,
+          "capital_headroom_usd": -975308.0743249278,
+          "line_headroom_usd": -9143324.90586624
+        },
+        "peak_external_usd": 25393324.90586624
+      },
+      "entity_1": {
+        "dates": 1994,
+        "capital_breach_days": 238,
+        "line_breach_days": 332,
+        "joint_breach_days": 233,
+        "first_joint_breach": "2022-08-01",
+        "worst_capital": {
+          "date": "2023-02-01",
+          "stress_pnl_loss_usd": 2774466.3970018197,
+          "external_usd": 37770018.37525485,
+          "capital_headroom_usd": -3842984.6264398824,
+          "line_headroom_usd": -21520018.375254847
+        },
+        "worst_line": {
+          "date": "2023-02-01",
+          "stress_pnl_loss_usd": 2774466.3970018197,
+          "external_usd": 37770018.37525485,
+          "capital_headroom_usd": -3842984.6264398824,
+          "line_headroom_usd": -21520018.375254847
+        },
+        "peak_external_usd": 37770018.37525485
+      },
+      "pooled_pass_masks_entity_breach_capital_headroom_usd": 132,
+      "pooled_pass_masks_entity_breach_line_headroom_usd": 205
+    }
+  }
+}
