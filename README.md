@@ -2,7 +2,7 @@
 
 Pricing equivalence, funding efficiency, residual risk and capital allocation.
 
-**Research through v0.5.1 — Independent P&L explain validation**
+**Research through v0.5.2 — Cash reuse and Treasury funding**
 
 This independent Q-Quant research project studies when a directly held fixed coupon note and a synthetic position via an FCN-linked total return swap deliver equivalent cash flows, and how frictions can alter the economics.
 
@@ -38,6 +38,8 @@ The first command fetches SPX, SOFR and VIX. The replay writes the locally gener
 The [v0.5 ledger](research/daily_pnl.md) adds deferred funding, collateral balances and cumulative P&L reconciliation. Its generated local output is `results/daily_pnl_ledger.csv`. Research milestones are tracked in commits. A formal GitHub Release is pending.
 
 See the [v0.5.1 validation](research/pnl_explain_validation.md) for independent funding and cash reconstruction, CSA sensitivities and adverse-day attribution.
+
+The [v0.5.2 Treasury replay](research/treasury_replay.md) compares cash reuse policies and applies public HIBOR and USD/HKD to the pooled funding scenario.
 
 ## Roadmap
 

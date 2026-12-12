@@ -1,0 +1,36 @@
+{
+  "first_date": "2019-01-02",
+  "last_date": "2026-12-07",
+  "last_hibor_observation": "2026-11-30",
+  "last_fx_observation": "2026-12-04",
+  "source_hashes": {
+    "hibor_overnight.json": "b61d8e0a5169cfa2ba8de58b2d0ce9d04107aa30d37213a32eaaf15b45e5b434",
+    "DEXHKUS.csv": "988a903f7a93f2bdad62789aad5605ebe2e0fd0df041650fe35f2942304950c1"
+  },
+  "books": {
+    "A_no_reuse": {
+      "pnl_usd": -5907738.064036142,
+      "base_funding_usd": 3324263.102477048,
+      "collateral_net_carry_usd": 1788415.1669868052,
+      "fx_pnl_usd": 0.0,
+      "market_contract_usd": -795059.7945722942,
+      "peak_external_usd": 81109944.90168422
+    },
+    "B_half_reuse": {
+      "pnl_usd": -5015777.657900113,
+      "base_funding_usd": 3324263.102477048,
+      "collateral_net_carry_usd": 896454.7608507813,
+      "fx_pnl_usd": 0.0,
+      "market_contract_usd": -795059.7945722942,
+      "peak_external_usd": 40796474.50450927
+    },
+    "C_treasury": {
+      "pnl_usd": -4126026.0268058334,
+      "base_funding_usd": 3324263.102477048,
+      "collateral_net_carry_usd": 7910.3241196153895,
+      "fx_pnl_usd": 1207.1943631242432,
+      "market_contract_usd": -795059.7945722942,
+      "peak_external_usd": 2011488.8635163605
+    }
+  }
+}

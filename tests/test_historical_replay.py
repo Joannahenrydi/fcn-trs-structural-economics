@@ -29,6 +29,7 @@ def test_matched_ledgers_cancel_and_carry_uses_calendar_days():
 
 def test_collateral_and_deferred_carry_closeout():
     from experiments.daily_pnl import roll_forward
+    from experiments.pnl_validation import oracle
 
     config = json.loads((ROOT / "configs/daily_pnl.json").read_text())
     config.update(json.loads((ROOT / "configs/historical.json").read_text()))
@@ -44,3 +45,17 @@ def test_collateral_and_deferred_carry_closeout():
     assert result[-1]["deferred_financing_cash_usd"] > 0
     assert result[-1]["funding_payable_usd"] == result[-1]["vm_posted_usd"] == 0
     assert max(abs(row["balance_sheet_error_usd"]) for row in result) < 1e-6
+    fields = ("vm_posted_usd", "im_posted_usd", "deferred_financing_cash_usd",
+              "funding_payable_usd", "cumulative_cash_usd", "cumulative_pnl_usd")
+    np.testing.assert_allclose([[row[field] for field in fields] for row in result],
+                               list(oracle(rows, config, config, {})), atol=1e-8, rtol=0)
+
+
+def test_treasury_pool_reuses_surplus_across_trades_without_overfunding():
+    from experiments.treasury_replay import external_balance, prior_lookup
+
+    positions = [(100., 0.), (20., 200.)]
+    assert external_balance(positions, 0., False) == (120., 0.)
+    assert external_balance(positions, .5, False) == (100., 20.)
+    assert external_balance(positions, 1., True) == (0., 120.)
+    assert prior_lookup({"2020-01-01": 1., "2020-01-03": 2.})("2020-01-03") == 1.
