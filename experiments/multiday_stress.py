@@ -52,7 +52,7 @@ def advance(position, spot, rate, vol, historical):
     return cash
 
 
-def simulate(entity, legs, market, future_dates, terms, cfg, historical, csa):
+def simulate(entity, legs, market, future_dates, terms, cfg, historical, csa, *, on_breach=None):
     def required_margin(value):
         return max(value-csa["vm_threshold_usd"], 0.), csa["im_rate"]*value
 
@@ -111,6 +111,9 @@ def simulate(entity, legs, market, future_dates, terms, cfg, historical, csa):
         shortfall = max(external-line, 0.)
         penalty = 0.
         if shortfall:
+            if on_breach is not None:
+                on_breach(day=day, funded=funded, legs=legs, pending=pending,
+                          cash_pnl=cash_pnl, line=line, closeout_bps=cfg["closeout_bps"])
             penalty = gross * cfg["closeout_bps"]/10000
             # Close at current marks with slippage; modeled collateral returns
             # on closeout and the short note reserve finances its repurchase.
@@ -129,7 +132,7 @@ def simulate(entity, legs, market, future_dates, terms, cfg, historical, csa):
     return timeline
 
 
-def main():
+def main(*, on_breach=None, write_results=True):
     def config(name):
         return json.loads((ROOT / f"configs/{name}.json").read_text())
 
@@ -180,8 +183,12 @@ def main():
         if len(dates) != len(cfg["spot_multipliers"]):
             raise ValueError("Anchor requires a full stress window")
         output[anchor] = {entity: simulate(entity, legs[entity], market[index], dates, terms,
-                                           cfg, historical, csa) for entity, terms in entities.items()}
-    (ROOT / "results/multiday_stress.json").write_text(json.dumps(output, indent=2)+"\n")
+                                           cfg, historical, csa,
+                                           on_breach=(on_breach if anchor == "2020-03-16"
+                                                      and entity == "entity_0" else None))
+                          for entity, terms in entities.items()}
+    if write_results:
+        (ROOT / "results/multiday_stress.json").write_text(json.dumps(output, indent=2)+"\n")
 
 
 if __name__ == "__main__":

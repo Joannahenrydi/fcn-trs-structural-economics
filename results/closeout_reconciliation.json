@@ -1,0 +1,141 @@
+{
+  "date": "2020-03-23",
+  "line_usd": 8125000.0,
+  "candidates": 4,
+  "full_liquidation": {
+    "closed_cohorts": [
+      "SPX-2020-01-02",
+      "SPX-2020-03-02"
+    ],
+    "liquidated_fractions": {
+      "SPX-2020-03-02": 1.0,
+      "SPX-2020-01-02": 1.0
+    },
+    "opening_cash_after_line_usd": -31987.51602460444,
+    "opening_draw_usd": 8125000.0,
+    "pre_closeout_line_gap_usd": 31987.51602460537,
+    "vm_returned_usd": 16740738.677419165,
+    "im_returned_usd": 856847.8940391287,
+    "reuse_capacity_change_usd": -9192388.016354473,
+    "note_repurchase_cash_usd": -16901919.842167094,
+    "note_reserve_release_usd": 16901919.842167094,
+    "trs_closeout_cash_after_daily_reset_usd": 0.0,
+    "cancelled_pending_margin_net_usd": -350570.73718284257,
+    "closeout_cost_usd": 118053.50272020295,
+    "repayment_usd": 8125000.0,
+    "incremental_draw_usd": 0.0,
+    "closing_cash_usd": 130157.53635901585,
+    "closing_debt_usd": 0.0,
+    "remaining_required_funding_usd": 0.0,
+    "remaining_shortfall_usd": 0.0,
+    "independent_funding_difference_usd": 0.0,
+    "economic_equity_difference_usd": 1.5570549294352531e-09,
+    "remaining_absolute_mark_mismatch_usd": 0.0
+  },
+  "no_action": {
+    "closed_cohorts": [],
+    "liquidated_fractions": {},
+    "opening_cash_after_line_usd": -31987.51602460444,
+    "opening_draw_usd": 8125000.0,
+    "pre_closeout_line_gap_usd": 31987.51602460537,
+    "vm_returned_usd": 0.0,
+    "im_returned_usd": 0.0,
+    "reuse_capacity_change_usd": 0.0,
+    "note_repurchase_cash_usd": 0,
+    "note_reserve_release_usd": 0,
+    "trs_closeout_cash_after_daily_reset_usd": 0.0,
+    "cancelled_pending_margin_net_usd": 0,
+    "closeout_cost_usd": 0.0,
+    "repayment_usd": 0.0,
+    "incremental_draw_usd": 0.0,
+    "closing_cash_usd": -31987.51602460444,
+    "closing_debt_usd": 8125000.0,
+    "remaining_required_funding_usd": 8156987.516024604,
+    "remaining_shortfall_usd": 31987.51602460444,
+    "independent_funding_difference_usd": -9.313225746154785e-10,
+    "economic_equity_difference_usd": 0.0,
+    "remaining_absolute_mark_mismatch_usd": 74267.47856191918
+  },
+  "minimum_cost_single_cohort_fraction": {
+    "closed_cohorts": [],
+    "liquidated_fractions": {
+      "SPX-2020-03-02": 0.007294942931590498
+    },
+    "opening_cash_after_line_usd": -31987.51602460444,
+    "opening_draw_usd": 8125000.0,
+    "pre_closeout_line_gap_usd": 31987.51602460537,
+    "vm_returned_usd": 62543.26723013492,
+    "im_returned_usd": 3194.9693077593492,
+    "reuse_capacity_change_usd": -33312.0393459741,
+    "note_repurchase_cash_usd": -62790.765996199225,
+    "note_reserve_release_usd": 62790.765996199225,
+    "trs_closeout_cash_after_daily_reset_usd": 0.0,
+    "cancelled_pending_margin_net_usd": -1631.6679747827106,
+    "closeout_cost_usd": 438.68116730338977,
+    "repayment_usd": 1.2301939023018349e-08,
+    "incremental_draw_usd": 0.0,
+    "closing_cash_usd": 0.0,
+    "closing_debt_usd": 8124999.999999988,
+    "remaining_required_funding_usd": 8124999.999999988,
+    "remaining_shortfall_usd": -0.0,
+    "independent_funding_difference_usd": 1.862645149230957e-09,
+    "economic_equity_difference_usd": -2.988713276863564e-09,
+    "remaining_absolute_mark_mismatch_usd": 74023.42294191782
+  },
+  "minimum_cost_partial": {
+    "closed_cohorts": [
+      "SPX-2020-01-02"
+    ],
+    "liquidated_fractions": {
+      "SPX-2020-01-02": 1.0
+    },
+    "opening_cash_after_line_usd": -31987.51602460444,
+    "opening_draw_usd": 8125000.0,
+    "pre_closeout_line_gap_usd": 31987.51602460537,
+    "vm_returned_usd": 8167228.532563409,
+    "im_returned_usd": 418877.46195752255,
+    "reuse_capacity_change_usd": -4625931.546665271,
+    "note_repurchase_cash_usd": -8294482.2535485495,
+    "note_reserve_release_usd": 8294482.2535485495,
+    "trs_closeout_cash_after_daily_reset_usd": 0.0,
+    "cancelled_pending_margin_net_usd": -126899.62829495408,
+    "closeout_cost_usd": 57918.53368518883,
+    "repayment_usd": 3870268.3981458675,
+    "incremental_draw_usd": 0.0,
+    "closing_cash_usd": 0.0,
+    "closing_debt_usd": 4254731.6018541325,
+    "remaining_required_funding_usd": 4254731.6018541325,
+    "remaining_shortfall_usd": -0.0,
+    "independent_funding_difference_usd": 0.0,
+    "economic_equity_difference_usd": -8.440110832452774e-10,
+    "remaining_absolute_mark_mismatch_usd": 33455.45294734277
+  },
+  "minimum_residual_mark_mismatch_partial": {
+    "closed_cohorts": [
+      "SPX-2020-01-02"
+    ],
+    "liquidated_fractions": {
+      "SPX-2020-01-02": 1.0
+    },
+    "opening_cash_after_line_usd": -31987.51602460444,
+    "opening_draw_usd": 8125000.0,
+    "pre_closeout_line_gap_usd": 31987.51602460537,
+    "vm_returned_usd": 8167228.532563409,
+    "im_returned_usd": 418877.46195752255,
+    "reuse_capacity_change_usd": -4625931.546665271,
+    "note_repurchase_cash_usd": -8294482.2535485495,
+    "note_reserve_release_usd": 8294482.2535485495,
+    "trs_closeout_cash_after_daily_reset_usd": 0.0,
+    "cancelled_pending_margin_net_usd": -126899.62829495408,
+    "closeout_cost_usd": 57918.53368518883,
+    "repayment_usd": 3870268.3981458675,
+    "incremental_draw_usd": 0.0,
+    "closing_cash_usd": 0.0,
+    "closing_debt_usd": 4254731.6018541325,
+    "remaining_required_funding_usd": 4254731.6018541325,
+    "remaining_shortfall_usd": -0.0,
+    "independent_funding_difference_usd": 0.0,
+    "economic_equity_difference_usd": -8.440110832452774e-10,
+    "remaining_absolute_mark_mismatch_usd": 33455.45294734277
+  }
+}

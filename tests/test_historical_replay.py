@@ -100,3 +100,16 @@ def test_forced_closeout_is_absorbing():
     assert [row["state"] for row in rows] == ["forced_closeout", "closed"]
     assert rows[0]["closeout_cost_usd"] > 0
     assert rows[1]["cumulative_pnl_usd"] == rows[0]["cumulative_pnl_usd"]
+
+
+def test_closeout_waterfall_reconciles_given_collateral_and_debt():
+    from experiments.closeout_reconciliation import waterfall
+
+    result = waterfall({"T"}, [("T", "E", "P", 80., 20., 50.)],
+                       {"T": [100., 100.]}, {"T": 10.}, -5., 50., 100.)
+    assert result["pre_closeout_line_gap_usd"] == 5.
+    assert result["repayment_usd"] == 43.
+    assert result["closing_debt_usd"] == 7.
+    assert result["cancelled_pending_margin_net_usd"] == 10.
+    assert result["economic_equity_difference_usd"] == 0.
+    assert result["independent_funding_difference_usd"] == 0.
