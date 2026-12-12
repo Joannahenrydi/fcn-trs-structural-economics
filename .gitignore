@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 data/market/
 results/historical_ledger.csv
+results/daily_pnl_ledger.csv

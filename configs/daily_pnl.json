@@ -1,0 +1,9 @@
+{
+  "vm_threshold_usd": 250000,
+  "vm_minimum_transfer_usd": 100000,
+  "im_rate": 0.05,
+  "collateral_funding_spread": 0.0075,
+  "hkd_funding_fraction": 0.25,
+  "hkd_annual_rate_scenario": 0.045,
+  "usd_hkd_fx_scenario": 7.8
+}

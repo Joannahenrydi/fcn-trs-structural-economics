@@ -1,0 +1,11 @@
+# v0.5 daily funding and collateral ledger
+
+This extension consumes the v0.4 trade replay on public market inputs. Every trade ID and book rolls forward separately. Coupon, redemption, note MTM and TRS cash resets retain their v0.4 definitions. Contractual termination stops accrual on the corresponding leg after its final scheduled cash reset. The short note hedge in D has its own collateral balance, released when that hedge ends even if the TRS survives.
+
+D posts VM above a USD 250,000 threshold subject to a USD 100,000 minimum transfer, plus IM of 5% of the short hedge mark. Posted principal is a recoverable cash asset. The preceding balance accrues interest at lagged SOFR, while funding is split 75% USD at SOFR plus 75 bp and 25% HKD at an assumed 4.5% with USD/HKD fixed at 7.8. HKD cost is recorded in local currency and translated to USD. FX P&L is zero under fixed translation. Net financing accrues on actual calendar days divided by 360, compounds unpaid balances at lagged SOFR and settles at month end or trade termination. At an open cutoff accruals remain payable.
+
+The ledger reconciles cumulative economic P&L to cumulative cash plus signed note MTM and posted collateral, less unpaid funding. Cash P&L includes entry cash and principal settlement. Unrealized changes include note MTM and the change in accrued financing. Collateral principal transfers enter cash and the balance sheet equally and have no direct P&L. Residual attribution separates market/contract, base carry, collateral carry and interest on unpaid funding.
+
+Across 22,992 rows through 2026-12-07 the maximum balance-sheet difference is approximately USD 0.000000013. Matched books B/C remain zero to floating-point precision. D net P&L is −USD 5.91 million versus −USD 4.12 million in v0.4. Net funding is USD 5.12 million, and active-day 97.5% ES is approximately USD 129,794. The comparison isolates the effect of the chosen accrual and collateral assumptions on the same market replay.
+
+The CSA, HKD rate and FX level are research assumptions. The engine covers contractual calls and maturity, while default-driven closeout, payment delays and actual HIBOR/FX inputs remain open. The published artifacts are code and aggregate results. The daily ledger is generated locally from public data and research contracts.
