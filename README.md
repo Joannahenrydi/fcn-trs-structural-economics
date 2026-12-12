@@ -2,7 +2,7 @@
 
 Pricing equivalence, funding efficiency, residual risk and capital allocation.
 
-**Research through v0.5 — Daily P&L, funding and collateral replay**
+**Research through v0.5.1 — Independent P&L explain validation**
 
 This independent Q-Quant research project studies when a directly held fixed coupon note and a synthetic position via an FCN-linked total return swap deliver equivalent cash flows, and how frictions can alter the economics.
 
@@ -30,11 +30,14 @@ python -m experiments.market_data --end 2026-12-08
 python -m experiments.historical_replay
 python -m experiments.edgar_replay
 python -m experiments.daily_pnl
+python -m experiments.pnl_validation
 ```
 
 The first command fetches SPX, SOFR and VIX. The replay writes the locally generated daily ledger to `results/historical_ledger.csv`. See the [v0.4 methodology and results](research/historical_replay.md), [summary JSON](results/historical_summary.json) and [public contract cash-flow reconstruction](results/edgar_note_replay.json).
 
 The [v0.5 ledger](research/daily_pnl.md) adds deferred funding, collateral balances and cumulative P&L reconciliation. Its generated local output is `results/daily_pnl_ledger.csv`. Research milestones are tracked in commits. A formal GitHub Release is pending.
+
+See the [v0.5.1 validation](research/pnl_explain_validation.md) for independent funding and cash reconstruction, CSA sensitivities and adverse-day attribution.
 
 ## Roadmap
 

@@ -1,0 +1,115 @@
+{
+  "verified_rows": 22992,
+  "max_abs_oracle_errors_usd": {
+    "vm_posted_usd": 0.0,
+    "im_posted_usd": 0.0,
+    "deferred_financing_cash_usd": 3.637978807091713e-11,
+    "funding_payable_usd": 3.637978807091713e-11,
+    "cumulative_cash_usd": 1.1641532182693481e-10,
+    "cumulative_pnl_usd": 1.2223608791828156e-08
+  },
+  "imperfect_trs_bridge_usd": {
+    "market_and_contract": -795059.794572295,
+    "base_funding": -3324263.102477059,
+    "collateral_carry": -1788415.1669868107,
+    "deferred_compounding": -5738.345064565394
+  },
+  "worst_five_daily_pnl": [
+    {
+      "date": "2026-11-20",
+      "pnl_usd": -387318.0262891578,
+      "market_and_contract": -382484.40453377366,
+      "base_funding": -4410.183288524235,
+      "collateral_carry": -413.08699332685046,
+      "deferred_compounding": -10.351473533043418
+    },
+    {
+      "date": "2026-11-04",
+      "pnl_usd": -209712.73757787145,
+      "market_and_contract": -204841.25119159743,
+      "base_funding": -4463.72319731577,
+      "collateral_carry": -405.769968813624,
+      "deferred_compounding": -1.9932201446349609
+    },
+    {
+      "date": "2021-06-30",
+      "pnl_usd": -201241.21178398255,
+      "market_and_contract": -200319.27295916528,
+      "base_funding": -440.51094916733024,
+      "collateral_carry": -481.38693272146713,
+      "deferred_compounding": -0.04094292848282066
+    },
+    {
+      "date": "2019-04-01",
+      "pnl_usd": -195467.30203668986,
+      "market_and_contract": -193845.29749971256,
+      "base_funding": -682.9604685726781,
+      "collateral_carry": -939.0440684046202,
+      "deferred_compounding": 0.0
+    },
+    {
+      "date": "2020-01-31",
+      "pnl_usd": -172814.03522772627,
+      "market_and_contract": -172203.87545902096,
+      "base_funding": -231.44086199417075,
+      "collateral_carry": -377.99917193871926,
+      "deferred_compounding": -0.7197347724107317
+    }
+  ],
+  "csa_sensitivity": [
+    {
+      "threshold_usd": 0,
+      "im_rate": 0.0,
+      "pnl_usd": -5870151.089112333,
+      "peak_cohort_collateral_usd": 10675505.02603491
+    },
+    {
+      "threshold_usd": 0,
+      "im_rate": 0.05,
+      "pnl_usd": -5957448.487623122,
+      "peak_cohort_collateral_usd": 11209786.705481471
+    },
+    {
+      "threshold_usd": 0,
+      "im_rate": 0.1,
+      "pnl_usd": -6044745.886133897,
+      "peak_cohort_collateral_usd": 11744068.384928033
+    },
+    {
+      "threshold_usd": 250000,
+      "im_rate": 0.0,
+      "pnl_usd": -5826179.010589916,
+      "peak_cohort_collateral_usd": 10425505.02603491
+    },
+    {
+      "threshold_usd": 250000,
+      "im_rate": 0.05,
+      "pnl_usd": -5913476.409100694,
+      "peak_cohort_collateral_usd": 10959786.705481471
+    },
+    {
+      "threshold_usd": 250000,
+      "im_rate": 0.1,
+      "pnl_usd": -6000773.807611465,
+      "peak_cohort_collateral_usd": 11494068.384928033
+    },
+    {
+      "threshold_usd": 1000000,
+      "im_rate": 0.0,
+      "pnl_usd": -5694262.775022631,
+      "peak_cohort_collateral_usd": 9675505.02603491
+    },
+    {
+      "threshold_usd": 1000000,
+      "im_rate": 0.05,
+      "pnl_usd": -5781560.173533421,
+      "peak_cohort_collateral_usd": 10209786.705481471
+    },
+    {
+      "threshold_usd": 1000000,
+      "im_rate": 0.1,
+      "pnl_usd": -5868857.572044195,
+      "peak_cohort_collateral_usd": 10744068.384928033
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 415" role="img" aria-label="Imperfect TRS cumulative profit and loss waterfall in USD millions">
+<rect width="820" height="415" fill="white"/>
+<g font-family="sans-serif" fill="#172533" text-anchor="middle">
+<text x="410" y="30" font-size="20">Historical imperfect B2B TRS P&amp;L</text>
+<text x="410" y="54" font-size="13">USD millions · v0.5 research assumptions</text>
+<rect x="47" y="81.00" width="86" height="37.65" fill="#ac493b"/>
+<text x="90" y="135.65" font-size="13">-0.795</text>
+<text x="90" y="403" font-size="13">Market / contract</text>
+<rect x="207" y="118.65" width="86" height="157.40" fill="#ac493b"/>
+<text x="250" y="293.05" font-size="13">-3.324</text>
+<text x="250" y="403" font-size="13">Base funding</text>
+<rect x="367" y="276.05" width="86" height="84.68" fill="#ac493b"/>
+<text x="410" y="377.73" font-size="13">-1.788</text>
+<text x="410" y="403" font-size="13">Collateral carry</text>
+<rect x="527" y="360.73" width="86" height="1.00" fill="#ac493b"/>
+<text x="570" y="378.00" font-size="13">-0.006</text>
+<text x="570" y="403" font-size="13">Compounding</text>
+<rect x="687" y="81.00" width="86" height="280.00" fill="#214c76"/>
+<text x="730" y="378.00" font-size="13">-5.913</text>
+<text x="730" y="403" font-size="13">Net P&amp;L</text>
+</g>
+</svg>
